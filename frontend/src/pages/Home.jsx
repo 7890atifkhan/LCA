@@ -8,7 +8,7 @@ export default function Home() {
       <LandingHero />
 
       <section className="panel">
-        <h2 className="panel__title">Why LCA AI</h2>
+        <h2 className="panel__title">Why Mine2Mind</h2>
         <div className="features">
           <div className="feature-card">
             <h3 className="feature-card__title">Environmental Insights</h3>
