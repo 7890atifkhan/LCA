@@ -1,0 +1,81 @@
+/* Core layout and theme for LCA AI frontend */
+:root{
+  --primary:#1E90FF; /* blue */
+  --accent:#2E8B57; /* green */
+  --muted:#6B7280; /* gray */
+  --bg:#ffffff;
+  --surface:#f8fafb;
+  --radius:12px;
+  --card-padding:16px;
+}
+
+/* Navigation */
+.lca-nav{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;background:var(--bg);box-shadow:0 1px 0 rgba(16,24,40,0.04)}
+.lca-nav__brand{font-weight:700;color:var(--accent)}
+.lca-nav__links{display:flex;gap:18px;list-style:none;margin:0;padding:0}
+.lca-nav__item{color:var(--muted);cursor:pointer}
+.lca-nav__actions{display:flex;gap:10px;align-items:center}
+
+/* Buttons */
+.lca-btn{padding:8px 14px;border-radius:8px;border:1px solid transparent;font-weight:600;cursor:pointer}
+.lca-btn--primary{background:linear-gradient(90deg,var(--accent),var(--primary));color:#fff}
+.lca-btn--ghost{background:transparent;border-color:rgba(16,24,40,0.06);color:var(--muted)}
+
+/* Hero */
+.hero{display:flex;gap:28px;align-items:center;padding:40px 20px;background:linear-gradient(180deg,rgba(30,144,255,0.03),transparent);border-bottom:1px solid rgba(16,24,40,0.03)}
+.hero__inner{flex:1;max-width:760px}
+.hero__title{font-size:28px;margin:0 0 10px;color:#0f172a}
+.hero__subtitle{margin:0 0 18px;color:var(--muted);line-height:1.5}
+.hero__ctas{display:flex;gap:12px}
+.hero__visual{width:320px;flex:0 0 320px}
+.hero__wave{width:100%;height:auto}
+
+/* Panels and pages */
+.page{padding:18px}
+.panel{background:var(--surface);border-radius:var(--radius);padding:var(--card-padding);margin:18px 0}
+.panel--muted{background:transparent;border:1px dashed rgba(16,24,40,0.04)}
+.panel__title{margin:0 0 8px}
+.panel__desc{margin:0 0 12px;color:var(--muted)}
+
+/* Features grid */
+.features{display:flex;gap:12px}
+.feature-card{background:#fff;border-radius:8px;padding:12px;flex:1;box-shadow:0 6px 18px rgba(16,24,40,0.03)}
+.feature-card__title{margin:0 0 6px}
+.feature-card__desc{margin:0;color:var(--muted)}
+
+/* Team */
+.team-grid{display:flex;gap:12px}
+.team-card{background:#fff;padding:12px;border-radius:8px;flex:1;text-align:center}
+.team-card__photo{height:64px;width:64px;border-radius:100px;margin:0 auto 8px;background:linear-gradient(180deg,var(--accent),var(--primary));opacity:0.18}
+
+/* Dashboard grid */
+.dashboard-grid{display:grid;grid-template-columns:1fr 360px;gap:18px;align-items:start}
+.dashboard-grid__item{background:#fff;padding:12px;border-radius:8px}
+.dashboard-grid__sankey{min-height:240px}
+.dashboard-grid__right{display:flex;flex-direction:column;gap:12px}
+.chart-card{background:#fff;padding:10px;border-radius:8px}
+.chart-title{margin:0 0 8px}
+.export-actions{display:flex;gap:10px}
+
+/* Charts styles */
+.node-rect{fill:#ffffff;stroke:rgba(16,24,40,0.06)}
+.node-label{font-size:12px;fill:#0f172a}
+.bar-rect{fill:var(--primary);opacity:0.9}
+.bar-label{font-size:12px;fill:var(--muted)}
+
+/* Footer */
+.site-footer{padding:18px 20px;background:var(--bg);border-top:1px solid rgba(16,24,40,0.04)}
+.site-footer__inner{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.site-footer__link{color:var(--muted);margin-right:10px}
+.site-footer__copy{color:var(--muted)}
+
+/* Utilities */
+.page--dashboard .panel{padding:18px}
+
+/* Responsive: maintain breakpoints if present */
+@media (max-width: 768px){
+  .hero{flex-direction:column;align-items:flex-start}
+  .dashboard-grid{grid-template-columns:1fr;}
+  .hero__visual{width:100%;flex:0 0 auto}
+  .lca-nav__links{display:none}
+}
