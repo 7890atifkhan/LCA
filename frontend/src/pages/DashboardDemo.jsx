@@ -1,5 +1,4 @@
 import React from 'react';
-import '../components/styles.css';
 import SankeyDemo from '../components/charts/SankeyDemo';
 import PieChartDemo from '../components/charts/PieChartDemo';
 import BarChartDemo from '../components/charts/BarChartDemo';
