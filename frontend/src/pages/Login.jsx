@@ -1,6 +1,5 @@
 import React, { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import '../components/styles.css'
 
 export default function Login(){
   const [form,setForm]=useState({email:'',password:''});
