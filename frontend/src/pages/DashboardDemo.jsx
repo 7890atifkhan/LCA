@@ -26,7 +26,7 @@ export default function DashboardDemo() {
     // Simple print-to-PDF flow: open a new window and call print
     const content = document.querySelector('.page--dashboard').innerHTML;
     const win = window.open('', '_blank');
-    win.document.write(`<html><head><title>LCA Demo Report</title><style>body{font-family:Inter,Arial;padding:20px;color:#0f172a}</style></head><body>${content}</body></html>`);
+    win.document.write(`<html><head><title>Mine2Mind Demo Report</title><style>body{font-family:Inter,Arial;padding:20px;color:#0f172a}</style></head><body>${content}</body></html>`);
     win.document.close();
     setTimeout(()=>{ win.print(); win.close(); }, 600);
   }
