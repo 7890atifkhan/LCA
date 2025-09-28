@@ -1,5 +1,4 @@
 import React, { useContext } from 'react';
-import './styles.css';
 import { ThemeContext } from '../contexts/ThemeContext';
 import { I18nContext } from '../contexts/I18nContext';
 
