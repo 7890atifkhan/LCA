@@ -17,7 +17,7 @@ export default function DashboardDemo() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = 'lca-demo.csv';
+    a.download = 'mine2mind-demo.csv';
     a.click();
     URL.revokeObjectURL(url);
   }
