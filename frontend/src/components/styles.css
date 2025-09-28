@@ -101,3 +101,20 @@ body{font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica
   .lca-nav__links{display:none}
   .container{padding:14px}
 }
+
+/* Dark theme overrides when data-theme="dark" is on the document element */
+:root[data-theme='dark']{
+  --primary:#60a5fa;
+  --accent:#34d399;
+  --muted:#94a3b8;
+  --bg:#0b1220;
+  --surface:#0f1724;
+  --glass:rgba(255,255,255,0.03);
+  color-scheme: dark;
+}
+
+:root[data-theme='dark'] body{background:var(--bg);color:#e6eef8}
+:root[data-theme='dark'] .panel{background:linear-gradient(180deg,#0f1724,#0b1220);border:1px solid rgba(255,255,255,0.03)}
+:root[data-theme='dark'] .feature-card{background:linear-gradient(180deg,#0f1724,#071022)}
+:root[data-theme='dark'] .lca-nav__item a{color:rgba(255,255,255,0.85)}
+:root[data-theme='dark'] .site-footer{border-top-color:rgba(255,255,255,0.02)}
