@@ -9,7 +9,7 @@ export default function Login(){
   function handleSubmit(e){
     e.preventDefault();
     // Simple mock auth: store user and redirect
-    localStorage.setItem('lca_user', JSON.stringify({email:form.email}));
+    localStorage.setItem('mine2mind_user', JSON.stringify({email:form.email}));
     navigate('/dashboard');
   }
 
