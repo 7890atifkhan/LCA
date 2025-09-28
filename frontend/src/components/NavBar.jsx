@@ -1,6 +1,3 @@
-import React from 'react';
-import './styles.css';
-
 import React, { useContext } from 'react';
 import './styles.css';
 import { ThemeContext } from '../contexts/ThemeContext';
