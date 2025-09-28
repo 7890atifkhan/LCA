@@ -2,13 +2,13 @@ import React, { createContext, useState } from 'react';
 
 const translations = {
   en: {
-    brand: 'LCA AI',
+    brand: 'Mine2Mind',
     home_title: 'AI-Powered LCA for Sustainable Metallurgy',
     get_started: 'Get Started',
     book_demo: 'Book a Demo',
   },
   es: {
-    brand: 'LCA IA',
+    brand: 'Mine2Mind',
     home_title: 'LCA impulsado por IA para metalurgia sostenible',
     get_started: 'Comenzar',
     book_demo: 'Reservar demo',
