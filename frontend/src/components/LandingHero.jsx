@@ -1,18 +1,20 @@
-import React from 'react';
+import React, { useContext } from 'react';
 import './styles.css';
+import { I18nContext } from '../contexts/I18nContext';
 
 export default function LandingHero() {
+  const { t } = useContext(I18nContext);
   return (
     <header className="hero">
       <div className="hero__inner">
-        <h1 className="hero__title">AI-Powered LCA for Sustainable Metallurgy</h1>
+        <h1 className="hero__title">{t.home_title}</h1>
         <p className="hero__subtitle">
           Rapidly assess environmental impacts of metals with AI-augmented Life Cycle Assessment —
           compare raw vs recycled flows, visualize emissions, and export results.
         </p>
         <div className="hero__ctas">
-          <button className="lca-btn lca-btn--primary">Get Started</button>
-          <button className="lca-btn lca-btn--ghost">Book a Demo</button>
+          <button className="lca-btn lca-btn--primary">{t.get_started}</button>
+          <button className="lca-btn lca-btn--ghost">{t.book_demo}</button>
         </div>
       </div>
       <div className="hero__visual" aria-hidden>
