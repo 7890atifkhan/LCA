@@ -1,5 +1,4 @@
 import React, { useContext } from 'react';
-import './styles.css';
 import { I18nContext } from '../contexts/I18nContext';
 
 export default function LandingHero() {
