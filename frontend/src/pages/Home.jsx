@@ -1,5 +1,4 @@
 import React from 'react';
-import '../components/styles.css';
 import LandingHero from '../components/LandingHero';
 
 export default function Home() {
