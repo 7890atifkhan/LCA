@@ -1,5 +1,4 @@
 import React, { useState } from 'react'
-import '../components/styles.css'
 
 export default function Contact(){
   const [form, setForm] = useState({name:'', email:'', message:''});
