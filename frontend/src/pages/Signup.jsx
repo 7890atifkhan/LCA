@@ -9,7 +9,7 @@ export default function Signup(){
   function handleSubmit(e){
     e.preventDefault();
     // Mock signup
-    localStorage.setItem('lca_user', JSON.stringify({email:form.email}));
+    localStorage.setItem('mine2mind_user', JSON.stringify({email:form.email}));
     navigate('/dashboard');
   }
 
