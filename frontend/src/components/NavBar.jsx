@@ -1,10 +1,18 @@
 import React from 'react';
 import './styles.css';
 
+import React, { useContext } from 'react';
+import './styles.css';
+import { ThemeContext } from '../contexts/ThemeContext';
+import { I18nContext } from '../contexts/I18nContext';
+
 export default function NavBar() {
+  const { toggle, theme } = useContext(ThemeContext);
+  const { locale, setLocale, t } = useContext(I18nContext);
+
   return (
     <nav className="lca-nav">
-      <div className="lca-nav__brand">LCA AI</div>
+      <div className="lca-nav__brand">{t.brand}</div>
       <ul className="lca-nav__links">
         <li className="lca-nav__item"><a href="/">Home</a></li>
         <li className="lca-nav__item"><a href="/how">How it Works</a></li>
@@ -13,8 +21,15 @@ export default function NavBar() {
         <li className="lca-nav__item"><a href="/contact">Contact</a></li>
       </ul>
       <div className="lca-nav__actions">
-        <a href="/demo"><button className="lca-btn lca-btn--ghost">Book a Demo</button></a>
-        <a href="/signup"><button className="lca-btn lca-btn--primary">Get Started</button></a>
+        <select value={locale} onChange={e=>setLocale(e.target.value)} style={{borderRadius:10,padding:'6px 8px'}}>
+          <option value="en">EN</option>
+          <option value="es">ES</option>
+        </select>
+
+        <button className="lca-btn lca-btn--ghost" onClick={toggle} title="Toggle theme">{theme === 'light' ? '🌞' : '🌙'}</button>
+
+        <a href="/demo"><button className="lca-btn lca-btn--ghost">{t.book_demo}</button></a>
+        <a href="/signup"><button className="lca-btn lca-btn--primary">{t.get_started}</button></a>
       </div>
     </nav>
   );
