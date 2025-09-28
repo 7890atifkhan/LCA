@@ -1,5 +1,4 @@
 import React from 'react'
-import '../components/styles.css'
 
 const posts = [
   { id: 1, title: 'Why LCA Matters for Metallurgy', excerpt: 'Introduction to life cycle thinking and metal production impacts.' },
